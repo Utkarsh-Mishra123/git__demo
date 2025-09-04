@@ -1,2 +1,2 @@
 # git__demo
-This is first project
+This is first my project
